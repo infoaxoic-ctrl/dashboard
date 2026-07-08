@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.zaindashboardais.twa",
+        "sha256_cert_fingerprints": ["79:B0:77:13:55:7F:86:7C:A6:2D:E0:A7:B7:FB:9B:A8:60:8F:E7:CB:23:3E:F3:07:F0:5F:DB:4F:EC:A4:6B:5E"]
+      }
+    }]
